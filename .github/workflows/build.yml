@@ -52,7 +52,7 @@ jobs:
       - name: Cross-compile and package
         run: |
           docker run --rm -v "$PWD":/root/workspace miyoomini-toolchain \
-            make -C /root/workspace PLATFORM=miyoomini package
+            make -C /root/workspace PLATFORM=miyoomini package && (file /root/workspace/build/miyoomini/stickfight || true)
           sudo chown -R "$USER":"$USER" dist build
 
       - uses: actions/upload-artifact@v4
