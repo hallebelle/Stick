@@ -1,0 +1,7 @@
+{
+    "label": "Stick Fight",
+    "icon": "icon.png",
+    "iconsel": "icon_sel.png",
+    "launch": "launch.sh",
+    "description": "Stickman fighting game. Versus CPU or survival."
+}

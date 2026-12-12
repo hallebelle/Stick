@@ -1,0 +1,5 @@
+build/
+dist/
+smoke.bmp
+stickfight.sav
+*.zip
